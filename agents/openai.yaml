@@ -1,0 +1,4 @@
+interface:
+  display_name: "毕业论文写作"
+  short_description: "整合已有研究材料，完善学位论文整体框架、章节内容与前后逻辑。"
+  default_prompt: "打开 $thesis-writing。"

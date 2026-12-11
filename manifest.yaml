@@ -1,0 +1,8 @@
+name: thesis-writing
+version: 1.0.0
+entry: SKILL.md
+description: "整合已有研究材料，完善学位论文整体框架、章节内容与前后逻辑。"
+metadata:
+  version: 1.0.0
+  display_name: "毕业论文写作"
+  product_copy: assets/product-copy.json
